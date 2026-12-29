@@ -139,11 +139,11 @@ curl http://localhost:4300/estatisticas/destaque
 
 ## Contratos de eventos
 
-| Tipo | Publicado por | Dados principais |
-|---|---|---|
-| `AvistamentoCriado` | Avistamentos | `{ "id", "local", "descricao" }` |
-| `RelatoCriado` | Relatos | `{ "id", "texto", "confirmacoes", "avistamentoId" }` |
-| `RelatoConfirmado` | Relatos | `{ "id", "avistamentoId", "confirmacoes" }` |
+| Tipo | Publicado por | Tratado por | Dados principais |
+|---|---|---|---|
+| `AvistamentoCriado` | Avistamentos | Consulta e Estatisticas | `{ "id", "local", "descricao" }` |
+| `RelatoCriado` | Relatos | Consulta e Estatisticas | `{ "id", "texto", "confirmacoes", "avistamentoId" }` |
+| `RelatoConfirmado` | Relatos | Consulta e Estatisticas | `{ "id", "avistamentoId", "confirmacoes" }` |
 
 Exemplo de publicacao direta no barramento:
 
