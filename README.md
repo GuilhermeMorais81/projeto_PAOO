@@ -152,3 +152,7 @@ curl -X POST http://localhost:10000/eventos \
   -H "Content-Type: application/json" \
   -d "{\"tipo\":\"AvistamentoCriado\",\"dados\":{\"id\":1,\"local\":\"Ipiranga\",\"descricao\":\"Objeto luminoso\"}}"
 ```
+
+## Licenças
+
+Para duvidas em relação à licença e direitos autorais, acesse o arquivo `LICENSE`, presente no diretorio raiz do projeto.
