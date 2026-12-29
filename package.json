@@ -1,0 +1,24 @@
+{
+  "name": "projeto_paoo",
+  "version": "1.0.0",
+  "description": "- Guilherme Rizzo Morais - RA 2040482512010",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently --raw -k -n avistamentos,barramento,consulta,estatisticas,relatos -c auto \"npm --prefix ./avistamentos run dev\" \"npm --prefix ./barramento-de-eventos run dev\" \"npm --prefix ./consulta run dev\" \"npm --prefix ./estatisticas run dev\" \"npm --prefix ./relatos run dev\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GuilhermeMorais81/projeto_PAOO.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GuilhermeMorais81/projeto_PAOO/issues"
+  },
+  "homepage": "https://github.com/GuilhermeMorais81/projeto_PAOO#readme",
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
