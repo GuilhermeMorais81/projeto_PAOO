@@ -45,6 +45,7 @@ Na raiz do projeto:
 
 ```bash
 npm install
+npm install:all
 npm run dev
 ```
 
