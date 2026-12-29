@@ -39,17 +39,22 @@ Nessa arquitetura, nenhum microsserviço se comunica diretamente com outro (isto
 
 Por isso, foi criado um Barramento de eventos, que recebe os eventos de um microsserviço e distribui o por broadcast (todos os outros microsserviços recebem esse evento pelo barramento). Apesar de haver diversos barramentos no mercado como Apache Kafka com um nivel maior de sofisticação, essa foi uma abordagem escolhida com fins didaticos para o projeto.
 
-## Como executar
+## Instalando dependencias
 
 Na raiz do projeto:
 
 ```bash
 npm install
-npm install:all
-npm run dev
+npm run install:all
 ```
 
-O comando inicia os cinco microsservicos simultaneamente.
+## Como executar
+
+Na raiz do projeto:
+
+```bash
+npm run dev
+```
 
 ## Endpoints
 
